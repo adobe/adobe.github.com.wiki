@@ -58,11 +58,11 @@ Here is an example of a featured object:
 ```javascript
 {
 	"title": "Brackets, code the web",
-	"logo": "img/brackets_logo.svg",
+	"logo": "img/brackets_logo.svg", // the relative path to the logo, it can be a jpg, a png, an svg...
 	"textHeader": [
-		"<h3>Brackets</h3>",
-		"<p class='details'>Open-source code editor<br> built <em>with</em> the web <em>for</em> the web<br/>",
-		"<a href='http://brackets.io/' target='_blank'>Learn more...</a></p>"
+		"<h3>Brackets</h3>", // the name of the featured item, in a <h3>
+		"<p class='details'>Open-source code editor<br> built <em>with</em> the web <em>for</em> the web<br/>", // a little description embedded in a paragraph with class 'details'
+		"<a href='http://brackets.io/' target='_blank'>Learn more...</a></p>" // still in the <p> tag, an external (target='_blank' make it open in a new tab) link to learn more about the featured item.
 	]
 }
 ```
