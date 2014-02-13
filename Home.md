@@ -1,6 +1,6 @@
 The new version of the Adobe Github Homepage is pulling all the data it displays from the GitHub API. It is made in such a way that it is easy to change:
 
-- the list of all the github organisations related to Adobe,
+- the list of all the github organisations related to Adobe, from which all the data is pulled
 - the featured slides you can see on top of [the repositories](adobe.github.io#projects) and [the organisations list](adobe.github.io#organisations).
 
 The purpose of this wiki is to explain how to update this content.
